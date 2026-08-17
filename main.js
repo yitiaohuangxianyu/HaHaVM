@@ -12,6 +12,8 @@ const name = "";
 // 情况日志
 fs.writeFileSync(`./user/${name}/log.txt`, "");
 // 创建虚拟机实例
+// ldObj: 应对 document.all 检测的对象构造函数
+const ldObj = function ldObj(){};
 const vm = new VM({
     sandbox:{fs, ldObj, _name_:name}
 });
